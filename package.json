@@ -1,0 +1,11 @@
+{
+  "name": "private-eye-bouncers-wordpress",
+  "version": "1.0.0",
+  "description": "Local WordPress site for Private Eye Bouncers",
+  "scripts": {
+    "start": "cmd /c start-site.bat",
+    "stop": "cmd /c stop-site.bat"
+  },
+  "author": "Tech Hub Systems",
+  "license": "ISC"
+}

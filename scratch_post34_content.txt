@@ -1,0 +1,636 @@
+<div class="peb-elite-wrap peb-neu">
+
+<!-- HERO SHOWCASE -->
+<section class="peb-hero-showcase-section">
+    <div class="peb-hero-showcase-container">
+        <div class="peb-device-frame">
+            <div class="peb-hero-body">
+
+                <!-- TOP-LEFT EDITORIAL CARD -->
+                <div class="peb-hero-left-content">
+                    <div class="peb-title-lockup">
+                        <h1 class="peb-title-brand-group peb-title-rotator" id="pebHeroTitleRotator">
+                            <div class="peb-title-slide active">
+                                <span class="peb-title-brand-primary">CLOSE PROTECTION</span>
+                                <span class="peb-title-brand-accent">VIP BOUNCERS</span>
+                            </div>
+                            <div class="peb-title-slide">
+                                <span class="peb-title-brand-primary">CELEBRITY DETAIL</span>
+                                <span class="peb-title-brand-accent">STAGE SECURITY</span>
+                            </div>
+                            <div class="peb-title-slide">
+                                <span class="peb-title-brand-primary">VENUE ACCESS</span>
+                                <span class="peb-title-brand-accent">CROWD CONTROL</span>
+                            </div>
+                        </h1>
+                        <div class="peb-title-badge-pill">
+                            <span class="peb-title-badge-top">VIP BOUNCER SQUAD</span>
+                            <span class="peb-title-badge-sub">ARMED &bull; UNARMED &bull; 24/7</span>
+                        </div>
+                    </div>
+
+                    <div class="peb-hero-subrow">
+                        <div class="peb-thumb-card peb-thumb-slideshow" id="pebThumbSlideshow" title="Click to open photo gallery">
+                            <div class="peb-thumb-slide active" data-caption="VIP Stage Close Protection Lineup" data-index="0">
+                                <img decoding="async" src="./wp-content/uploads/real-photos/stage-close-protection.jpg" alt="Private Eye Bouncers team lined up in front of concert stage">
+                            </div>
+                            <div class="peb-thumb-slide" data-caption="Concert Stage Barrier Defense Squad" data-index="1">
+                                <img decoding="async" src="./wp-content/uploads/real-photos/concert-stage-guard.jpg" alt="Bouncers stationed along a concert stage barrier">
+                            </div>
+                            <div class="peb-thumb-slide" data-caption="PNCA Auditorium Bouncer Squad" data-index="2">
+                                <img decoding="async" src="./wp-content/uploads/real-photos/pnca-live-squad.jpg" alt="Uniformed bouncer squad at PNCA Auditorium in Islamabad">
+                            </div>
+                            <div class="peb-thumb-slide" data-caption="Hotel Ballroom Security Squad" data-index="3">
+                                <img decoding="async" src="./wp-content/uploads/real-photos/hotel-ballroom-squad.jpg" alt="PEB security team standing inside a hotel ballroom">
+                            </div>
+                            <div class="peb-thumb-slide" data-caption="Islamabad Event Access Control and Metal Detectors" data-index="4">
+                                <img decoding="async" src="./wp-content/uploads/real-photos/islamabad-eat-scanners.jpg" alt="Security staff conducting metal detector screening at Islamabad Eat Festival">
+                            </div>
+                            <div class="peb-thumb-slide" data-caption="Red Carpet Event Protection Team" data-index="5">
+                                <img decoding="async" src="./wp-content/uploads/real-photos/luxury-gala-red-carpet.jpg" alt="Bouncers stationed beside a red carpet and stage area">
+                            </div>
+                            <div class="peb-thumb-indicators">
+                                <span class="peb-thumb-dot active"></span>
+                                <span class="peb-thumb-dot"></span>
+                                <span class="peb-thumb-dot"></span>
+                                <span class="peb-thumb-dot"></span>
+                                <span class="peb-thumb-dot"></span>
+                                <span class="peb-thumb-dot"></span>
+                            </div>
+                            <div class="peb-thumb-overlay-hint">
+                                <span class="peb-thumb-hint-text">View Photos</span>
+                            </div>
+                        </div>
+
+                        <div class="peb-subtext-wrap">
+                            <div class="peb-tagline-rotator" id="pebTaglineRotator">
+                                <div class="peb-tagline-slide active">
+                                    <div class="peb-tagline-title">
+                                        <span class="peb-tagline-kicker">CONCERT &amp; STAGE SECURITY</span>
+                                    </div>
+                                    <p class="peb-hero-desc">
+                                        Uniformed guards protect concerts, festivals, and private venues across Pakistan.
+                                    </p>
+                                </div>
+                                <div class="peb-tagline-slide">
+                                    <div class="peb-tagline-title">
+                                        <span class="peb-tagline-kicker">ISLAMABAD &amp; NATIONWIDE</span>
+                                    </div>
+                                    <p class="peb-hero-desc">
+                                        Our guards work at PNCA, Islamabad Eat, PSL matches, and outdoor venues.
+                                    </p>
+                                </div>
+                                <div class="peb-tagline-slide">
+                                    <div class="peb-tagline-title">
+                                        <span class="peb-tagline-kicker">DIRECT OPERATIONS DESK</span>
+                                    </div>
+                                    <p class="peb-hero-desc">
+                                        We provide armed and unarmed guards for artists, guests, and private venues.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="peb-hero-pills">
+                                <a href="./services/" class="peb-pill-btn peb-pill-btn-secondary">
+                                    <span>Our Services</span>
+                                </a>
+                                <a href="./contact-us/" class="peb-pill-btn peb-pill-btn-primary">
+                                    <span>Hire Bouncers</span>
+                                    <span class="peb-pill-btn-icon">&nearr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONTINUOUS ZERO-BLACK-SCREEN CELEBRITY REEL ENGINE -->
+                <div class="peb-video-gallery-viewport">
+                    <video id="pebHeroVideoA" class="peb-hero-loop-video" src="./wp-content/uploads/videos/hero-montage-loop.mp4" autoplay muted playsinline preload="metadata" style="opacity: 1; z-index: 2; object-position: 50% 50%;"></video>
+                    <video id="pebHeroVideoB" class="peb-hero-loop-video" src="./wp-content/uploads/videos/reel-peb-squad-01.mp4" muted playsinline preload="metadata" style="opacity: 0; z-index: 1; object-position: 50% 30%;"></video>
+                    <div class="peb-video-overlay-gradient"></div>
+
+                    <div id="pebCelebrityBadge" class="peb-celebrity-badge peb-badge-visible">
+                        <div class="peb-badge-inner">
+                            <div class="peb-badge-header">
+                                <span class="peb-badge-tag">VIP ARCHIVE // PEB-SEC</span>
+                                <span class="peb-badge-sep">&bull;</span>
+                                <span id="pebBadgeMission" class="peb-badge-mission">LIVE ARENA STAGE PERFORMANCE (ISLAMABAD)</span>
+                            </div>
+                            <div class="peb-badge-artist-row">
+                                <span id="pebBadgeArtist" class="peb-badge-artist">AKCENT (INTERNATIONAL ICON)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DIAGONAL SEPARATOR CHANNEL -->
+                <svg class="peb-white-diagonal-channel" viewBox="0 0 250 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <line x1="250" y1="20" x2="20" y2="250" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+                </svg>
+
+                <!-- BRANDED WALKIE-TALKIE -->
+                <div class="peb-walkie-straddle-wrap" title="Private Eye Bouncers Two-Way Radio">
+                    <img decoding="async" src="./wp-content/uploads/peb-walkie-branded.png" alt="Private Eye Bouncers branded two-way radio" class="peb-walkie-3d-img">
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FULLSCREEN GALLERY LIGHTBOX MODAL -->
+<div id="pebPhotoLightboxModal" class="peb-lightbox-modal" role="dialog" aria-modal="true" aria-label="Deployment Photo Gallery">
+    <div class="peb-lightbox-backdrop"></div>
+    <div class="peb-lightbox-container">
+        <header class="peb-lightbox-header">
+            <div class="peb-lightbox-meta">
+                <span class="peb-lightbox-counter" id="pebLightboxCounter">01 / 06</span>
+                <span class="peb-lightbox-sep">&bull;</span>
+                <span class="peb-lightbox-caption" id="pebLightboxCaption">VIP Stage Close Protection Lineup</span>
+            </div>
+            <button type="button" class="peb-lightbox-close-btn" id="pebLightboxClose" aria-label="Close Gallery">&times;</button>
+        </header>
+
+        <div class="peb-lightbox-stage">
+            <button type="button" class="peb-lightbox-nav-btn peb-lightbox-prev" id="pebLightboxPrev" aria-label="Previous Photo">&#10094;</button>
+            <div class="peb-lightbox-figure-wrap">
+                <img decoding="async" id="pebLightboxMainImg" class="peb-lightbox-img" src="./wp-content/uploads/real-photos/stage-close-protection.jpg" alt="Deployment photo">
+            </div>
+            <button type="button" class="peb-lightbox-nav-btn peb-lightbox-next" id="pebLightboxNext" aria-label="Next Photo">&#10095;</button>
+        </div>
+
+        <div class="peb-lightbox-thumbs-bar" id="pebLightboxThumbsBar"></div>
+    </div>
+</div>
+
+<!-- HIDDEN STATS PLACEHOLDER (Unverified numbers hidden per PLACEHOLDERS.md) -->
+<section class="peb-stats-bar" hidden aria-hidden="true"></section>
+
+<!-- SECTION 3: AGENCY OVERVIEW & OPERATING STANDARDS (PHOTO/TEXT SPLIT + BORDER-TOP STRIP) -->
+<section class="sec-pad bg-dark-2 peb-editorial-about">
+    <div class="auto-container">
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <h2 class="peb-section-heading">Close protection and event guards</h2>
+                <p class="peb-lead-copy">
+                    We provide uniformed guards, door staff, and close protection across Pakistan.
+                </p>
+                <p class="peb-body-copy">
+                    Our guards manage entry gates, stage barriers, backstage doors, and guest arrivals.
+                </p>
+                <div class="peb-about-actions">
+                    <a href="./about-us/" class="peb-neu-btn-secondary">About the agency &rarr;</a>
+                    <a href="./Private_Eye_Bouncers_Profile_Updated.pdf" target="_blank" class="peb-neu-btn-outline">Company Profile (PDF, 10 pages) &darr;</a>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <figure class="peb-editorial-figure">
+                    <img decoding="async" src="./wp-content/uploads/real-photos/pnca-live-squad.jpg" alt="Private Eye Bouncers uniformed team lined up before a live concert at PNCA Amphitheatre in Islamabad">
+                    <figcaption>Uniformed guards on duty at PNCA in Islamabad.</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="peb-mission-strip">
+            <p class="peb-mission-quote">
+                Our focus is practical event safety: clear entry control, calm handling of crowds, and reliable protection for guests and property.
+            </p>
+            <span class="peb-mission-values">Professionalism &bull; Integrity &bull; Vigilance</span>
+        </div>
+
+        <div class="row peb-standards-strip">
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="peb-standard-item">
+                    <span class="peb-standard-num">01</span>
+                    <h3>Uniformed Presence</h3>
+                    <p>Briefed guards in uniform handle gate checks, stage lines, and guest reception.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="peb-standard-item">
+                    <span class="peb-standard-num">02</span>
+                    <h3>Client Discretion</h3>
+                    <p>We control backstage, hotel, and greenroom doors so artists move safely.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="peb-standard-item">
+                    <span class="peb-standard-num">03</span>
+                    <h3>Active Gate Control</h3>
+                    <p>Guards manage entry lanes, check tickets, and stop trouble early.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="peb-standard-item">
+                    <span class="peb-standard-num">04</span>
+                    <h3>On-Site Equipment</h3>
+                    <p>We supply metal detector gates, handheld scanners, radios, and event CCTV.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 4: CORE SERVICES (NUMBERED EDITORIAL ROWS WITH THIN DIVIDERS) -->
+<section class="sec-pad bg-dark-1 peb-editorial-services">
+    <div class="auto-container">
+        <div class="peb-section-header-left">
+            <h2 class="peb-section-heading">Services</h2>
+            <p class="peb-section-intro">We cover public events, venues, retail stores, and personal protection.</p>
+        </div>
+
+        <div class="peb-ledger-list">
+            <div class="peb-ledger-row">
+                <div class="peb-ledger-title-col">
+                    <span class="peb-ledger-num">01</span>
+                    <h3>Event Security</h3>
+                </div>
+                <div class="peb-ledger-body-col">
+                    <p>Guards handle door checks, stage barriers, backstage access, and crowd flow at events.</p>
+                    <ul class="peb-inline-scope">
+                        <li>Entry lane crowd flow</li>
+                        <li>Backstage and VIP access</li>
+                        <li>Emergency exit readiness</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="peb-ledger-row">
+                <div class="peb-ledger-title-col">
+                    <span class="peb-ledger-num">02</span>
+                    <h3>Venue Security</h3>
+                </div>
+                <div class="peb-ledger-body-col">
+                    <p>Door staff check guests, patrol rooms, and handle disputes calmly at venues.</p>
+                    <ul class="peb-inline-scope">
+                        <li>Front-door ID checks</li>
+                        <li>Floor supervision</li>
+                        <li>Orderly patron removal</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="peb-ledger-row">
+                <div class="peb-ledger-title-col">
+                    <span class="peb-ledger-num">03</span>
+                    <h3>Executive Protection</h3>
+                </div>
+                <div class="peb-ledger-body-col">
+                    <p>Armed and unarmed guards protect performers, executives, and public figures during travel and appearances.</p>
+                    <ul class="peb-inline-scope">
+                        <li>Close protection officers</li>
+                        <li>Arrival and departure escorts</li>
+                        <li>Crowd and press buffering</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="peb-ledger-row">
+                <div class="peb-ledger-title-col">
+                    <span class="peb-ledger-num">04</span>
+                    <h3>Retail Protection</h3>
+                </div>
+                <div class="peb-ledger-body-col">
+                    <p>Uniformed guards watch store entrances and floors to prevent theft.</p>
+                    <ul class="peb-inline-scope">
+                        <li>Uniformed floor officers</li>
+                        <li>Stock and display watch</li>
+                        <li>Entrance and exit control</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="peb-ledger-row">
+                <div class="peb-ledger-title-col">
+                    <span class="peb-ledger-num">05</span>
+                    <h3>Consultation Services</h3>
+                </div>
+                <div class="peb-ledger-body-col">
+                    <p>Pre-event site walk-throughs, vulnerability checks, entry-lane layouts, barrier placement, and contingency planning matched to the venue.</p>
+                    <ul class="peb-inline-scope">
+                        <li>Site risk walk-throughs</li>
+                        <li>Barrier and lane layout</li>
+                        <li>Emergency response planning</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <a href="./services/" class="peb-text-link">Full service overview &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 5: SECURITY EQUIPMENT & SCANNERS (PHOTO/TEXT SPLIT WITH THIN DIVIDERS) -->
+<section class="sec-pad bg-dark-2 peb-editorial-equipment">
+    <div class="auto-container">
+        <div class="row align-items-center">
+            <div class="col-lg-5 mb-4 mb-lg-0">
+                <figure class="peb-editorial-figure">
+                    <img decoding="async" src="./wp-content/uploads/real-photos/islamabad-eat-scanners.jpg" alt="Private Eye Bouncers personnel operating entry screening checkpoints at Islamabad Eat Festival">
+                    <figcaption>Entry screening lanes and metal detector checks at Islamabad Eat.</figcaption>
+                </figure>
+            </div>
+            <div class="col-lg-7 pl-lg-5">
+                <h2 class="peb-section-heading">Security Equipment &amp; Scanner Rentals</h2>
+                <p class="peb-section-intro">Detection gates, handheld wands, radios, and temporary camera setups supplied with setup and operators.</p>
+
+                <div class="peb-spec-list">
+                    <div class="peb-spec-row">
+                        <h3>Walk-Through Gates</h3>
+                        <p>Metal detector arches for concert, stadium, and festival gates.</p>
+                    </div>
+                    <div class="peb-spec-row">
+                        <h3>Handheld Metal Detectors</h3>
+                        <p>Portable body scanners for secondary checks at entry gates.</p>
+                    </div>
+                    <div class="peb-spec-row">
+                        <h3>Walkie-Talkies &amp; Earpieces</h3>
+                        <p>Two-way radios with earpieces to link stage, gate, and escort teams.</p>
+                    </div>
+                    <div class="peb-spec-row">
+                        <h3>Event CCTV Monitoring</h3>
+                        <p>Temporary cameras and local recording for gates and venue perimeters.</p>
+                    </div>
+                </div>
+
+                <div class="mt-4">
+                    <a href="./security-equipment/" class="peb-neu-btn-secondary">View equipment catalog &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 6: OPERATIONAL FOOTAGE (SINGLE CARD GRID ON HOME PAGE) -->
+<section class="peb-action-videos-sec peb-neu-surface" id="operational-footage">
+    <div class="auto-container">
+        <div class="peb-section-header-left mb-3">
+            <h2 class="peb-section-heading">Operational Footage</h2>
+            <p class="peb-section-intro">Clips from live concerts, artist escorts, and tournaments in Pakistan. Select any clip to watch.</p>
+        </div>
+
+        <div class="peb-filter-nav mb-4 d-flex flex-wrap justify-content-start">
+            <button type="button" class="peb-filter-btn active" data-filter="all">All Deployments (8)</button>
+            <button type="button" class="peb-filter-btn" data-filter="vip">VIP &amp; Artist Escort</button>
+            <button type="button" class="peb-filter-btn" data-filter="stadium">Concerts &amp; Arenas</button>
+        </div>
+
+        <div class="row peb-video-grid">
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4 peb-video-col" data-category="vip">
+                <div class="peb-video-card peb-neu-card" data-video-src="./wp-content/uploads/videos/reel-atif-aslam-stage.mp4" data-video-title="Atif Aslam Live Arena Concert: Stage Defense" data-video-desc="Full-perimeter stage barricade cordon and close protection detail deployed for Atif Aslam during his live arena concert.">
+                    <div class="video-thumbnail-box">
+                        <video class="peb-card-preview-video" autoplay loop muted playsinline poster="./wp-content/uploads/videos/thumb-atif-aslam.jpg" preload="none" src="./wp-content/uploads/videos/reel-atif-aslam-stage.mp4"></video>
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-play-btn" aria-hidden="true">&#9654;</div>
+                        <span class="video-badge">Stage Defense</span>
+                        <span class="video-duration">0:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Atif Aslam Concert</h3>
+                        <span class="video-role">Live Arena Stage Defense</span>
+                        <p class="video-desc">Stage barrier line and artist protection at a live concert.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4 peb-video-col" data-category="vip">
+                <div class="peb-video-card peb-neu-card" data-video-src="./wp-content/uploads/videos/reel-talha-anjum.mp4" data-video-title="Talha Anjum (Young Stunners) Arena Concert Protection" data-video-desc="Close protection ring and front-stage barrier control for Talha Anjum during stadium concert appearance.">
+                    <div class="video-thumbnail-box">
+                        <video class="peb-card-preview-video" autoplay loop muted playsinline poster="./wp-content/uploads/videos/thumb-talha-anjum.jpg" preload="none" src="./wp-content/uploads/videos/reel-talha-anjum.mp4"></video>
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-play-btn" aria-hidden="true">&#9654;</div>
+                        <span class="video-badge">Artist Escort</span>
+                        <span class="video-duration">0:20</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Talha Anjum Live</h3>
+                        <span class="video-role">Young Stunners Tour</span>
+                        <p class="video-desc">Close protection and front-stage barrier at a live show.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4 peb-video-col" data-category="vip">
+                <div class="peb-video-card peb-neu-card" data-video-src="./wp-content/uploads/videos/reel-shamoon-ismail.mp4" data-video-title="Shamoon Ismail Corridor &amp; VIP Close Protection" data-video-desc="Back-corridor escort and greenroom protection for Shamoon Ismail at a festival appearance.">
+                    <div class="video-thumbnail-box">
+                        <video class="peb-card-preview-video" autoplay loop muted playsinline poster="./wp-content/uploads/videos/thumb-shamoon-ismail.jpg" preload="none" src="./wp-content/uploads/videos/reel-shamoon-ismail.mp4"></video>
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-play-btn" aria-hidden="true">&#9654;</div>
+                        <span class="video-badge">Close Protection</span>
+                        <span class="video-duration">0:29</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Shamoon Ismail Escort</h3>
+                        <span class="video-role">VIP Close Protection</span>
+                        <p class="video-desc">Corridor transit and greenroom protection for Shamoon Ismail.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4 peb-video-col" data-category="stadium">
+                <div class="peb-video-card peb-neu-card" data-video-src="./wp-content/uploads/videos/reel-hasan-raheem-dkp.mp4" data-video-title="Hasan Raheem Arena Concert: Pit Control" data-video-desc="Crowd buffer formation and front-row pit security maintaining artist safety during festival set.">
+                    <div class="video-thumbnail-box">
+                        <video class="peb-card-preview-video" autoplay loop muted playsinline poster="./wp-content/uploads/videos/thumb-hassan-raheem.jpg" preload="none" src="./wp-content/uploads/videos/reel-hasan-raheem-dkp.mp4"></video>
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-play-btn" aria-hidden="true">&#9654;</div>
+                        <span class="video-badge">Pit Security</span>
+                        <span class="video-duration">0:28</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Hasan Raheem Concert</h3>
+                        <span class="video-role">Pit &amp; Stage Security</span>
+                        <p class="video-desc">Front-row crowd barrier during an outdoor festival set.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4 peb-video-col" data-category="stadium">
+                <div class="peb-video-card peb-neu-card" data-video-src="./wp-content/uploads/videos/reel-mustafa-zahid.mp4" data-video-title="Mustafa Zahid (Roxen) Arena Concert Security" data-video-desc="Perimeter stage barrier security, stage clearance, and escort detail for Roxen frontman Mustafa Zahid.">
+                    <div class="video-thumbnail-box">
+                        <video class="peb-card-preview-video" autoplay loop muted playsinline poster="./wp-content/uploads/videos/thumb-mustafa-zahid.jpg" preload="none" src="./wp-content/uploads/videos/reel-mustafa-zahid.mp4"></video>
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-play-btn" aria-hidden="true">&#9654;</div>
+                        <span class="video-badge">Stage Perimeter</span>
+                        <span class="video-duration">0:10</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Mustafa Zahid (Roxen)</h3>
+                        <span class="video-role">Live Arena Stage Defense</span>
+                        <p class="video-desc">Stage barrier line and backstage escort for Mustafa Zahid.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4 peb-video-col" data-category="vip">
+                <div class="peb-video-card peb-neu-card" data-video-src="./wp-content/uploads/videos/reel-sajjad-ali.mp4" data-video-title="Sajjad Ali Live In Concert: VIP Protection" data-video-desc="Dedicated close protection squad guarding Sajjad Ali during arena concert performance.">
+                    <div class="video-thumbnail-box">
+                        <video class="peb-card-preview-video" autoplay loop muted playsinline poster="./wp-content/uploads/videos/thumb-sajjad-ali.jpg" preload="none" src="./wp-content/uploads/videos/reel-sajjad-ali.mp4"></video>
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-play-btn" aria-hidden="true">&#9654;</div>
+                        <span class="video-badge">VIP Escort Detail</span>
+                        <span class="video-duration">0:35</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Sajjad Ali Live</h3>
+                        <span class="video-role">Artist Close Protection</span>
+                        <p class="video-desc">Close protection and stage boundary control for Sajjad Ali.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4 peb-video-col" data-category="stadium">
+                <div class="peb-video-card peb-neu-card" data-video-src="./wp-content/uploads/videos/hero-montage-loop.mp4" data-video-title="Akcent (Adrian Sina) Live Concert Security" data-video-desc="Stage buffer containment, perimeter barrier control, and artist escort for Akcent live concert in Islamabad.">
+                    <div class="video-thumbnail-box">
+                        <video class="peb-card-preview-video" autoplay loop muted playsinline poster="./wp-content/uploads/videos/thumb-akcent.jpg" preload="none" src="./wp-content/uploads/videos/hero-montage-loop.mp4"></video>
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-play-btn" aria-hidden="true">&#9654;</div>
+                        <span class="video-badge">Concert Security</span>
+                        <span class="video-duration">0:28</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Akcent (Adrian Sina)</h3>
+                        <span class="video-role">International Concert</span>
+                        <p class="video-desc">Stage barrier and artist escort for Akcent in Islamabad.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4 peb-video-col" data-category="stadium">
+                <div class="peb-video-card peb-neu-card" data-video-src="./wp-content/uploads/videos/reel-pubg-championship.mp4" data-video-title="PUBG Mobile Championship: Arena Access Control" data-video-desc="Esports tournament security with walkthrough gates, team dugout protection, and crowd screening.">
+                    <div class="video-thumbnail-box">
+                        <video class="peb-card-preview-video" autoplay loop muted playsinline poster="./wp-content/uploads/videos/thumb-pubg-championship.jpg" preload="none" src="./wp-content/uploads/videos/reel-pubg-championship.mp4"></video>
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-play-btn" aria-hidden="true">&#9654;</div>
+                        <span class="video-badge">Esports Arena</span>
+                        <span class="video-duration">0:16</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">PUBG Championship</h3>
+                        <span class="video-role">Arena Access Control</span>
+                        <p class="video-desc">Tournament gate checks, team dugout protection, and crowd control.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-2">
+            <a href="https://www.instagram.com/privateeyebouncer_/" target="_blank" class="peb-text-link">More clips on Instagram (@privateeyebouncer_) &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 7: CLOSE PROTECTION ROSTER & EDITORIAL DEPLOYMENT PHOTOS -->
+<section class="sec-pad bg-dark-2 peb-editorial-vip">
+    <div class="auto-container">
+        <div class="peb-section-header-left">
+            <h2 class="peb-section-heading">Close Protection Roster</h2>
+            <p class="peb-section-intro">Our guards protect public appearances, concerts, and private travel.</p>
+        </div>
+
+        <ul class="peb-roster-grid">
+            <li>Atif Aslam</li>
+            <li>Shahid Afridi</li>
+            <li>Shaheen Afridi</li>
+            <li>Talha Anjum</li>
+            <li>Inzamam-ul-Haq</li>
+            <li>Akcent (Adrian Sina)</li>
+            <li>Bohemia</li>
+            <li>Shadab Khan</li>
+            <li>Asim Azhar</li>
+            <li>Humayun Saeed</li>
+            <li>Aima Baig</li>
+            <li>Mustafa Zahid</li>
+            <li>Ayesha Omar</li>
+            <li>Bilal Saeed</li>
+            <li>Sahar UK</li>
+            <li>Hassan Raheem</li>
+        </ul>
+
+        <div class="row mt-5 peb-editorial-gallery">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <figure class="peb-editorial-figure">
+                    <img decoding="async" src="./wp-content/uploads/real-photos/hotel-ballroom-squad.jpg" alt="Private Eye Bouncers uniformed team inside a hotel ballroom">
+                    <figcaption>
+                        <strong>Hotel &amp; Conference Detail</strong>
+                        <span>Uniformed guards stationed for conferences, dinners, and guest arrivals.</span>
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="col-lg-6">
+                <figure class="peb-editorial-figure">
+                    <img decoding="async" src="./wp-content/uploads/real-photos/luxury-gala-red-carpet.jpg" alt="Private Eye Bouncers personnel guarding a red carpet and stage cordon">
+                    <figcaption>
+                        <strong>Red Carpet &amp; Stage Cordon</strong>
+                        <span>Gate and stage-side bouncers managing guest entry and performer walkways at evening functions.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 8: CLIENTS & PUBLIC EVENTS (4-COLUMN BORDER-TOP INDEX) -->
+<section class="sec-pad bg-dark-1 peb-editorial-clients">
+    <div class="auto-container">
+        <div class="peb-section-header-left">
+            <h2 class="peb-section-heading">Clients &amp; Public Events</h2>
+            <p class="peb-section-intro">Organizations, tournaments, developments, and public festivals secured by PEB personnel.</p>
+        </div>
+
+        <div class="row peb-clients-index">
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="peb-client-col">
+                    <span class="peb-client-cat">Cricket &amp; Sports</span>
+                    <h3>PCB &amp; PSL</h3>
+                    <p>Pakistan Super League, PAK vs NZ Series, MSL, CPL, DCL, and PUBG Mobile Esports Arena.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="peb-client-col">
+                    <span class="peb-client-cat">Housing &amp; Developments</span>
+                    <h3>Capital &amp; Lahore Smart City</h3>
+                    <p>Park View City, Nova City, Kingdom Valley, and Star Marketing launches and site events.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="peb-client-col">
+                    <span class="peb-client-cat">Festivals &amp; Venues</span>
+                    <h3>Islamabad Eat &amp; Taste Fest</h3>
+                    <p>Fem Festival, PNCA Live Concerts, GSIS Family Gala, and Beaconhouse educational events.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="peb-client-col">
+                    <span class="peb-client-cat">Hospitality &amp; Brands</span>
+                    <h3>Red Bull &amp; Tim Hortons</h3>
+                    <p>Second Cup, brand activations, and flagship store openings across major cities.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 9: DIRECT OPERATIONS CONTACT BAND -->
+<section class="peb-cta-banner peb-editorial-cta">
+    <div class="auto-container">
+        <div class="row align-items-center">
+            <div class="col-lg-7 mb-3 mb-lg-0">
+                <h2 class="peb-section-heading mb-2">Book security for an upcoming event</h2>
+                <p class="peb-section-intro mb-0">Call our Islamabad desk to book guards, close protection, or screening gear.</p>
+            </div>
+            <div class="col-lg-5 d-flex flex-wrap justify-content-lg-end align-items-center peb-cta-actions">
+                <a href="https://wa.me/923165546622?text=Hello%20Private%20Eye%20Bouncers,%20I%20would%20like%20to%20book%20security%20personnel." target="_blank" class="peb-pill-btn-primary">
+                    <span>WhatsApp: +92 316 5546622</span>
+                    <span class="peb-pill-btn-icon">&nearr;</span>
+                </a>
+                <a href="tel:+923165546622" class="peb-neu-btn-secondary">
+                    Call +92 316 5546622
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>

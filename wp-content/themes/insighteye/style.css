@@ -1,0 +1,132 @@
+/*
+ * Theme Name: Insighteye
+ * Author: Template Path
+ * Author URI: http://themeforest.net/user/template_path
+ * Theme URI: https://wp1.themevibrant.com/newwp/insighteye
+ * Description: Insighteye Private security Business WordPress Theme developed specifically for all kind of security Business. Insighteye is best suit for house, villa, apartments, resorts and other residential as well as commercial complexes. Insighteye theme has beautiful and unique design that will be best suited for your online web presence. It has 100% responsive design and tested on all major handheld devices. Insighteye theme comes with necessary features for your online presence like gallery, blog, testimonial, team and appointment page etc. Insighteye can be a great choice for your online presence.
+ * Version: 1.3
+ * License: This theme or plugin is comprised of two parts. (1) the PHP code and integrated HTML are licensed under the General Public License (GPL). You will find a copy of the GPL in the same directory as this text file. (2) All other parts, but not limited to the CSS code, images, and design are licensed according to the license purchased from Envato.  Read more about licensing here: http://themeforest.net/licenses
+ * License URI: license.txt
+ * Tags: blog, two-columns, left-sidebar, accessibility-ready, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-images, microformats, post-formats, rtl-language-support, sticky-post, threaded-comments, translation-ready
+ * Text Domain: insighteye
+ * Tested up to: 6.5
+ * Requires PHP: 7.0
+*/
+.wp-caption {
+	margin-bottom: 2px;
+}
+
+.wp-caption-text {
+	margin-bottom: 5px;
+}
+
+.screen-reader-text {
+	margin-bottom: 12px;
+}
+
+.gallery-caption {
+	margin-bottom: 2px;
+}
+
+.bypostauthor {
+	margin-bottom: 2px;
+}
+
+.alignleft {
+	float: left;
+	margin-bottom: 20px;
+	margin-right: 20px;
+	max-width: 100%;
+}
+
+.alignright {
+	float: right !important;
+	margin-bottom: 20px;
+	margin-left: 20px;
+	max-width: 100%;
+}
+
+.aligncenter {
+	display: block;
+	margin: 0 auto 20px;
+}
+
+.col-md-4 .funfact-meta > i {
+	right: 27px;
+}
+
+.mycustom-pricing {
+	background-color: #090909 !important;
+}
+
+.on-hover {
+	display: none;
+	animation: fadeOut 0.5s;
+}
+
+.hver:hover .on-hover {
+	display: block;
+	animation: fadeIn 0.5s;
+}
+
+
+/* ========================================================
+   Private Eye Bouncers — Custom Branding & UI Enhancements
+   ======================================================== */
+:root {
+    --peb-primary: #d32f2f;
+    --peb-dark: #121212;
+    --peb-dark-card: #1a1a1a;
+    --peb-gray: #757575;
+}
+
+.main-header .logo-box img,
+.mobile-menu .nav-logo img {
+    max-height: 75px !important;
+    width: auto !important;
+    object-fit: contain;
+}
+
+.peb-hero {
+    border: 1px solid rgba(211, 47, 47, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.peb-hero h1 {
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.btn-peb {
+    background-color: var(--peb-primary) !important;
+    color: #fff !important;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-peb:hover {
+    background-color: #b71c1c !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(211, 47, 47, 0.35);
+}
+
+.peb-stats {
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    transition: all 0.3s ease-in-out;
+}
+
+.badge-peb {
+    background-color: #212529;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 30px;
+    border: 1px solid #333;
+    font-size: 0.95rem;
+    font-weight: 500;
+}

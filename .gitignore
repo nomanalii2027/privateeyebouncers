@@ -1,0 +1,8 @@
+# Local server binaries & OS/log clutter (keep all site images, videos, docs, HTML, CSS, JS, WP intact)
+.php/
+.tools/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
